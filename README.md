@@ -64,5 +64,136 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-MessageDesk is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+MessageDesk provides a business texting inbox platform designed for operations teams to manage, route, and collaborate on SMS communications. The service offers features such as shared inboxes, team roles and permissions, contact and CRM sync, broadcast messaging, analytics, archiving, and compliance tools like SOC 2 and HIPAA. It integrates with over 9,000 tools and supports phone number provisioning, webhooks, and a robust API for developers to build custom workflows and automations.
+
+**Areas:** Business Texting · Operations · Dispatch · Compliance · Integrations · Messaging Inbox
+
+## MessageDesk on APIs.io
+
+Everything profiled for MessageDesk is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/messagedesk/](https://apis.io/providers/messagedesk/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [MessageDesk API](https://apis.io/apis/messagedesk/messagedesk-api-2/) — MessageDesk provides a developer API documented at https://docs.messagedesk.com/. The docs describe endpoints for messaging, contacts, relays, and…
+- [MessageDesk API](https://apis.io/apis/messagedesk/messagedesk-api/) — MessageDesk API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-16); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Messagedesk Webhooks](https://apis.io/asyncapis/messagedesk/messagedesk-webhooks/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [PostIntegrationsDeveloperZapierCreateCommentActionRequest](https://apis.io/schemas/messagedesk/messagedesk-post-integrations-developer-zapier-create-comment-action-request/)
+- [PostIntegrationsDeveloperZapierCreateContactActionRequest](https://apis.io/schemas/messagedesk/messagedesk-post-integrations-developer-zapier-create-contact-action-request/)
+- [PostIntegrationsDeveloperZapierSendBroadcastActionRequest](https://apis.io/schemas/messagedesk/messagedesk-post-integrations-developer-zapier-send-broadcast-action-request/)
+- [PostIntegrationsDeveloperZapierSendGroupMessageActionRequest](https://apis.io/schemas/messagedesk/messagedesk-post-integrations-developer-zapier-send-group-message-action-request/)
+- [PostIntegrationsDeveloperZapierSendMessageActionRequest](https://apis.io/schemas/messagedesk/messagedesk-post-integrations-developer-zapier-send-message-action-request/)
+- [PostIntegrationsDeveloperZapierSubscribeResponse](https://apis.io/schemas/messagedesk/messagedesk-post-integrations-developer-zapier-subscribe-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Messagedesk Context](https://apis.io/jsonld/messagedesk/messagedesk-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [MessageDesk API Rules](https://apis.io/rules/messagedesk/messagedesk-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [MessageDesk Authentication](https://apis.io/security/messagedesk/messagedesk-authentication/)
+- [MessageDesk Domain Security](https://apis.io/security/messagedesk/messagedesk-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [MessageDesk Plans Pricing](https://apis.io/plans/messagedesk/messagedesk-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.messagedesk.com/)
+- [Getting started](https://docs.messagedesk.com/relays/create-edit)
+- [API reference](https://docs.messagedesk.com/)
+- [Pricing](https://www.messagedesk.com/pricing)
+- [Support](https://support.messagedesk.com/)
+- [Blog](https://www.messagedesk.com/blog)
+- [Terms of service](https://www.messagedesk.com/terms)
+- [Privacy policy](https://www.messagedesk.com/privacy)
+- [GitHub](https://github.com/messagedesk)
+- [Status](https://status.messagedesk.com)
+
+## API Evangelist rating
+
+**Kin Score 54.6** — strong · rubric 0.30.0 · scored 2026-12-16
+
+| Facet | Score |
+|---|---|
+| Discoverability | 67.9 |
+| Contract quality | 57.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 31.0 |
+| Developer ergonomics | 38.1 |
+| Access clarity | 59.1 |
+
+**Agent readiness 30.4** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/messagedesk/](https://apis.io/providers/messagedesk/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for MessageDesk: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/messagedesk/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
